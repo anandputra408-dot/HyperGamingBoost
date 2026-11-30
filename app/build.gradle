@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.hypergaming.boost'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.hypergaming.boost'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0 Extreme'
+    }
+}
